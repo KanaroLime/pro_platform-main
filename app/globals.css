@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  /* Palette */
+  --color-orange: #41AF06;
+  --color-orange-soft: #4ECC0A;
+  --color-steel: #9C9C9C;
+  --color-gray: #D9D9D9;
+  --color-gray-light: #F2F2F2;
+  --color-pearl: #EDE8D4;
+  --color-ink: #505050;
+}
+
+html, body { height: 100%; }
+body {
+  @apply bg-brand-gray-light text-brand-ink antialiased;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.container-p { @apply max-w-7xl mx-auto px-4 md:px-6 lg:px-8; }
+.card { @apply bg-white shadow-card rounded-lg border border-brand-gray; }
+.badge { @apply inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-gray-light; }
+.btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 font-medium; }
+.btn-primary { @apply bg-brand-orange text-white hover:opacity-95 disabled:opacity-50; }
+.btn-ghost { @apply bg-white border border-brand-gray hover:bg-brand-gray-light; }
+input, select {
+  @apply rounded-lg border border-brand-gray bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-orange;
+}

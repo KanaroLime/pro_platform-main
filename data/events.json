@@ -1,0 +1,181 @@
+[
+  {
+    "id": "evt-ai-edu",
+    "slug": "iskusstvennyi-intellekt-v-obrazovatelnoy-deyatelnosti",
+    "title": "Искусственный интеллект в образовательной деятельности",
+    "type": "деловая",
+    "format": "Мастер-класс",
+    "organizer": "ГБПОУ НСО «Новосибирский профессионально-педагогический колледж»",
+    "moderators": [
+      "Елизова Ю.В.",
+      "Сычев Д.А."
+    ],
+    "date": "2025-12-20",
+    "timeslots": [
+      "2025-12-20T10:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "ул. Немировича-Данченко, 121 (библиотека)"
+    },
+    "audience": [
+      "Педагогические работники СПО"
+    ],
+    "ovz": {
+      "allowed": false,
+      "notes": ""
+    },
+    "capacity": 60,
+    "registered": 12,
+    "registrationEnd": "2025-12-19T23:59:59+07:00",
+    "externalRegistrationUrl": ""
+  },
+  {
+    "id": "evt-creative-po",
+    "slug": "sozdanie-kreativnoy-sredy-v-kolledzhe",
+    "title": "Создание креативной среды при проведении профориентационной работы в колледже",
+    "type": "профориентационная",
+    "format": "Семинар",
+    "organizer": "ГАПОУ НСО «Новосибирский машиностроительный колледж»",
+    "moderators": [],
+    "date": "2025-02-26",
+    "timeslots": [
+      "2025-02-26T10:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "ул. Фадеева, 87 (конференц-зал)"
+    },
+    "audience": [
+      "Школьники",
+      "Студенты СПО",
+      "Педагоги"
+    ],
+    "ovz": {
+      "allowed": false,
+      "notes": ""
+    },
+    "capacity": 100,
+    "registered": 93,
+    "registrationEnd": "2025-02-25T23:59:59+07:00",
+    "externalRegistrationUrl": ""
+  },
+  {
+    "id": "evt-hr-meet",
+    "slug": "delovaya-vstrecha-professionalov-chelovecheskiy-resurs",
+    "title": "Деловая встреча профессионалов: человеческий ресурс как ключевой фактор",
+    "type": "деловая",
+    "format": "Деловая встреча",
+    "organizer": "ГБПОУ НСО «Новосибирский торгово-экономический колледж»",
+    "moderators": [
+      "Проценко А.А."
+    ],
+    "date": "2025-02-26",
+    "timeslots": [
+      "2025-02-26T12:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "ул. Каменская, 68 (актовый зал)"
+    },
+    "audience": [
+      "Эксперты",
+      "Участники чемпионата",
+      "Работодатели"
+    ],
+    "ovz": {
+      "allowed": false,
+      "notes": ""
+    },
+    "capacity": 80,
+    "registered": 80,
+    "registrationEnd": "2025-02-26T11:00:00+07:00",
+    "externalRegistrationUrl": ""
+  },
+  {
+    "id": "evt-open-college",
+    "slug": "ekskursiya-v-novosibirskiy-gorodskoy-otkrytyy-kolledzh",
+    "title": "Экскурсия в Новосибирский городской открытый колледж",
+    "type": "профориентационная",
+    "format": "Экскурсия",
+    "organizer": "АНО СПО «Новосибирский городской открытый колледж»",
+    "moderators": [],
+    "date": "2025-02-25",
+    "timeslots": [
+      "2025-02-25T10:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "ул. 2-я Союз Молодёжи, 31"
+    },
+    "audience": [
+      "Абитуриенты и родители"
+    ],
+    "ovz": {
+      "allowed": false,
+      "notes": ""
+    },
+    "capacity": 25,
+    "registered": 7,
+    "registrationEnd": "2025-02-24T23:59:59+07:00",
+    "externalRegistrationUrl": ""
+  },
+  {
+    "id": "evt-choose-prof",
+    "slug": "vremya-vybirat-professiyu",
+    "title": "Время выбирать профессию!",
+    "type": "профориентационная",
+    "format": "Интерактивно-экскурсионная программа",
+    "organizer": "ГБПОУ НСО «Новосибирский технический колледж им. А.И. Покрышкина»",
+    "moderators": [],
+    "date": "2025-02-26",
+    "timeslots": [
+      "2025-02-26T10:00:00+07:00",
+      "2025-02-26T12:00:00+07:00",
+      "2025-02-26T14:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "ул. Станционная, 30"
+    },
+    "audience": [
+      "Школьники"
+    ],
+    "ovz": {
+      "allowed": true,
+      "notes": "Нарушение слуха, нарушение зрения, НОДА"
+    },
+    "capacity": 90,
+    "registered": 63,
+    "registrationEnd": "2025-02-25T23:59:59+07:00",
+    "externalRegistrationUrl": ""
+  },
+  {
+    "id": "evt-bilet-v-buduschee",
+    "slug": "poseshchenie-tsentralizovannoy-ploshchadki",
+    "title": "Посещение централизованной площадки (регистрация на «Билет в будущее»)",
+    "type": "профориентационная",
+    "format": "Демонстрации и активности",
+    "organizer": "ГБУ НСО «Новосибирский центр развития профобразования»",
+    "moderators": [],
+    "date": "2025-02-27",
+    "timeslots": [
+      "2025-02-27T10:00:00+07:00"
+    ],
+    "location": {
+      "city": "Новосибирск",
+      "address": "пр. Дзержинского, 26"
+    },
+    "audience": [
+      "Школьники"
+    ],
+    "ovz": {
+      "allowed": true,
+      "notes": "Общие заболевания"
+    },
+    "capacity": 0,
+    "registered": 0,
+    "registrationEnd": "2025-02-26T23:59:59+07:00",
+    "externalRegistrationUrl": "https://bvbinfo.ru/"
+  }
+]
